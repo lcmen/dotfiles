@@ -5,11 +5,11 @@
       "src": "https://github.com/docunext/closetag.vim"
     },
     "fzf-lua": {
-      "rev": "5b88d6f0af7fcb41d4a8bb340bf70d7e3824ee9d",
+      "rev": "a3b5e6bebcc604d0286fffa1c4eb05b066a2a198",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "herdr-splits.nvim": {
-      "rev": "94f30cf4e9ac76ddf185a3acd0977be728fa4106",
+      "rev": "4556fc0e7d4895fd8c86a1727dd9104c39e6e7d4",
       "src": "https://github.com/lmilojevicc/herdr-splits.nvim"
     },
     "nerdtree": {
@@ -17,7 +17,7 @@
       "src": "https://github.com/scrooloose/nerdtree"
     },
     "nvim-lspconfig": {
-      "rev": "77b7432d4770d23b277d37923e5a08a442d8bb07",
+      "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "rational.nvim": {
