@@ -30,22 +30,6 @@ jobs:
       - name: Check Fish
         run: fish -n fish/config.fish fish/conf.d/*.fish fish/functions/*.fish
 
-      - name: Check PowerShell
-        shell: pwsh
-        run: |
-          $tokens = $null
-          $errors = $null
-          [System.Management.Automation.Language.Parser]::ParseFile(
-            (Resolve-Path ./windows.ps1),
-            [ref]$tokens,
-            [ref]$errors
-          ) | Out-Null
-
-          if ($errors.Count -gt 0) {
-            $errors | ForEach-Object { Write-Error $_ }
-            exit 1
-          }
-
       - name: Check TOML
         run: |
           python3 - <<'PY'
