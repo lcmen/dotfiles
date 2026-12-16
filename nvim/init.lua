@@ -6,7 +6,6 @@ local autocmd = vim.api.nvim_create_autocmd
 local cmd = vim.cmd
 local diag = vim.diagnostic
 local g = vim.g
-local lsp = vim.lsp
 local map = vim.keymap.set
 local opt_local = vim.opt_local
 local opts = { silent = true }
@@ -124,10 +123,6 @@ local user_cmd = vim.api.nvim_create_user_command
             map('n', 'gt', lsp.buf.type_definition, buf_opts)
         end,
     })
-
-    lsp.enable('eslint')                                                         -- npm -g install vscode-langservers-extracted
-    lsp.enable('ruby_lsp')                                                       -- gem install ruby_lsp
-    lsp.enable('ts_ls')                                                          -- npm -g install typescript-language-server
 -- }}}
 
 -- Bindings {{{
