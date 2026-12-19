@@ -56,6 +56,13 @@ case "${ID:-}" in
             "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu ${UBUNTU_CODENAME:-$VERSION_CODENAME} stable" \
             "/etc/apt/sources.list.d/docker.list"
 
+        add_apt_gpg_key \
+            "https://downloads.claude.ai/keys/claude-code.asc" \
+            "/etc/apt/keyrings/claude-code.asc"
+        add_apt_source \
+            "deb [signed-by=/etc/apt/keyrings/claude-code.asc] https://downloads.claude.ai/claude-code/apt/stable stable main" \
+            "/etc/apt/sources.list.d/claude-code.list"
+
         sudo apt-get update
         ;;
     *)
