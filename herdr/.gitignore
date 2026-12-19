@@ -6,3 +6,4 @@
 
 # Ignore all plugins
 plugins/github/
+plugins/github-installations/
