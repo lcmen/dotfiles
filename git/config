@@ -10,7 +10,7 @@
   name = Lucas Mendelowski
 [branch]
   # Automatically track remote branches when checking out to a branch
-  autoSetupMerge = true
+  autoSetupMerge = simple
   sort = -committerdate
 [diff "rails_credentials"]
   textconv = "bin/rails credentials:diff"
